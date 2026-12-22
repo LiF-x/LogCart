@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "LogCart",
   "name": "Log Cart",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A new Log Cart transport for LiF:YO. Credits to Kurai Zbig and Dorian.",
   "authors": [
     "Dorian Fendrel"
